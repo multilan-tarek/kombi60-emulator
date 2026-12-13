@@ -1,0 +1,21 @@
+[project]
+name = "cluster-emu-ui"
+version = "0.1.0"
+description = "PySide6 desktop for the C++20 E60 instrument cluster emulator"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["PySide6-Essentials==6.12.1"]
+
+[project.optional-dependencies]
+dev = ["black>=24,<27"]
+
+[tool.black]
+line-length = 120
+target-version = ["py310"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["ui"]
